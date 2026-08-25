@@ -1,0 +1,28 @@
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data & Experiments (Large Files)
+experiments/results/*.json
+experiments/retrieval_snapshots/*.json
+experiments/*.jsonl
+experiments/*.parquet
+*.log
+
+# Models
+models/
+*.onnx
+
+# OS
+.DS_Store
+Thumbs.db

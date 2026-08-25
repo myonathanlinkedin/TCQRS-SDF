@@ -1,0 +1,51 @@
+{
+  "dataset": "FEVER",
+  "queries": [
+    {
+      "id": "q1",
+      "text": "The 1986 NBA Finals pitted the Boston Celtics against the Houston Rockets."
+    },
+    {
+      "id": "q2",
+      "text": "Larry Bird was named the 1986 NBA Finals MVP."
+    },
+    {
+      "id": "q3",
+      "text": "The 1901 Villanova Wildcats football team captain was John J. Egan."
+    },
+    {
+      "id": "q4",
+      "text": "Gary Barnett was the head coach of the 1992 Northwestern Wildcats football team."
+    },
+    {
+      "id": "q5",
+      "text": "The 1897 Princeton Tigers football team lost the last game of the season against Yale."
+    },
+    {
+      "id": "q6",
+      "text": "Banco del Mutuo Soccorso released an instrumental album called '... di terra'."
+    },
+    {
+      "id": "q7",
+      "text": "The 1942 Pittsburgh Steelers season marked the club's tenth anniversary in the NFL."
+    },
+    {
+      "id": "q8",
+      "text": "San Lorenzo de Almagro won the Copa de Honor in the 1936 Argentine Primera División."
+    },
+    {
+      "id": "q9",
+      "text": "River Plate won the Copa Campeonato in the 1936 Argentine Primera División."
+    },
+    {
+      "id": "q10",
+      "text": "Offaly beat Kilkenny in the final of the 1998 All-Ireland Senior Hurling Championship."
+    }
+  ],
+  "parameters": {
+    "temperature": 0.5,
+    "alpha": 0.001,
+    "token_budget": 2048,
+    "top_k": 50
+  }
+}
